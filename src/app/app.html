@@ -1,0 +1,14 @@
+<header class="navbar">
+  <h1 class="logo">📚 Book Manager</h1>
+ 
+  <nav>
+    <a routerLink="/" routerLinkActive="active" [routerLinkActiveOptions]="{ exact: true }">Books List</a>
+    <a routerLink="/add" routerLinkActive="active">Add Book</a>
+  </nav>
+</header>
+ 
+<main class="content">
+  <router-outlet></router-outlet>
+</main>
+ 
+ 

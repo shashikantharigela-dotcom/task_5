@@ -1,0 +1,12 @@
+<button class="back-btn" (click)="back()">⬅ Back</button>
+ 
+<div class="detail-card" *ngIf="book">
+  <h2>{{ book.title }}</h2>
+ 
+  <p><strong>Author:</strong> {{ book.author }}</p>
+  <p><strong>Published:</strong> {{ book.published | date }}</p>
+  <p><strong>Description:</strong> {{ book.Description }}</p>
+  <p class="desc">{{ book.description }}</p>
+</div>
+ 
+ 

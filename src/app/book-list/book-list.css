@@ -1,0 +1,114 @@
+/* Page Title */
+.title {
+  font-size: 26px;
+  font-weight: 600;
+  margin-bottom: 25px;
+  color: #333;
+}
+
+/* Add Button */
+.add-btn {
+  padding: 10px 20px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  background: #4caf50;
+  color: white;
+  font-size: 15px;
+  font-weight: 500;
+  margin-bottom: 25px;
+  transition: 0.3s ease;
+}
+.add-btn:hover {
+  background: #43a047;
+  transform: translateY(-2px);
+}
+
+/* Card Grid */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 30px;
+  margin-top: 15px;
+}
+
+/* Book Card */
+.card {
+  background: #ffffff;
+  padding: 25px 20px;
+  border-radius: 16px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  transition: 0.25s ease-in-out;
+  cursor: pointer;
+  text-align: left;
+  border: 1px solid transparent;
+}
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+  border: 1px solid #e3e3e3;
+}
+
+/* Title inside card */
+.card h3 {
+  font-size: 20px;
+  color: #222;
+  margin-bottom: 6px;
+  font-weight: 600;
+}
+
+/* Author text */
+.author {
+  font-size: 15px;
+  color: #666;
+  margin-bottom: 12px;
+}
+
+/* Published section */
+.published {
+  font-size: 14px;
+  color: #333;
+  margin-bottom: 15px;
+}
+.published strong {
+  color: #222;
+}
+
+/* Buttons inside cards */
+.btn-row {
+  display: flex;
+  gap: 10px;
+  margin-top: 5px;
+}
+
+button {
+  padding: 6px 14px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  font-size: 14px;
+  transition: 0.2s ease;
+}
+
+.view {
+  background: #e0e0e0;
+}
+.view:hover {
+  background: #d5d5d5;
+}
+
+.edit {
+  background: #2196f3;
+  color: white;
+}
+.edit:hover {
+  background: #1e88e5;
+}
+
+.delete {
+  background: #e53935;
+  color: #fff;
+}
+.delete:hover {
+  background: #d32f2f;
+}/*# sourceMappingURL=book-list.css.map */

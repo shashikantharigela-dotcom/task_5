@@ -1,0 +1,25 @@
+<div class="form-container">
+  <h2>Edit Book</h2>
+ 
+  <form *ngIf="book" (ngSubmit)="save()">
+ 
+    <label>Title</label>
+    <input type="text" [(ngModel)]="book.title" name="title" required />
+ 
+    <label>Author</label>
+    <input type="text" [(ngModel)]="book.author" name="author" required />
+ 
+    <label>Published Date</label>
+    <input type="date" [(ngModel)]="book.published" name="published" required />
+ 
+    <label>Description</label>
+    <textarea [(ngModel)]="book.description" name="description"></textarea>
+ 
+    <div class="btn-group">
+      <button class="save" type="submit">Save</button>
+      <button class="cancel" type="button" (click)="cancel()">Cancel</button>
+    </div>
+  </form>
+</div>
+ 
+ 

@@ -1,0 +1,70 @@
+/* NAVBAR */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 40px;
+  background: white;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+ 
+.logo {
+  font-size: 24px;
+  font-weight: 600;
+  margin: 0;
+}
+ 
+/* NAV LINKS */
+nav a {
+  margin-left: 25px;
+  text-decoration: none;
+  font-size: 16px;
+  color: black;
+  padding-bottom: 5px;
+  border-bottom: 2px solid transparent;
+  transition: 0.3s ease;
+  font-weight: 500;
+}
+ 
+nav a.active {
+  color: #7a57ff;
+  border-bottom-color: #7a57ff;
+}
+ 
+nav a:hover {
+  color: #7a57ff;
+}
+ 
+/* CONTENT WRAPPER */
+.content {
+  padding: 40px 80px;
+}
+ 
+/* Background image behind everything */
+.content {
+  position: relative;
+  padding: 40px 80px;
+  min-height: 100vh;
+}
+ 
+/* Background overlay layer */
+.content::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+ 
+  background-image: url('/assets/background-book.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+ 
+  opacity: 0.90;     /* background visibility */
+  filter: blur(1px); /* soft blur so cards are clear */
+ 
+  z-index: -1;       /* pushes image behind everything */
+  pointer-events: none;
+}
+ 
+ 
+ 
+ 

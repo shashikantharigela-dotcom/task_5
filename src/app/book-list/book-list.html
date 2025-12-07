@@ -1,0 +1,15 @@
+<div class="grid">
+  <div class="card" *ngFor="let b of books" (click)="view(b.id)">
+    <h3>{{ b.title }}</h3>
+    <p class="author">By {{ b.author }}</p>
+    <p class="published"><strong>Published:</strong> {{ b.published | date }}</p>
+ 
+    <div class="btn-row" (click)="$event.stopPropagation()">
+      <button class="view" (click)="view(b.id)">View</button>
+      <button class="edit" (click)="edit(b.id)">Edit</button>
+      <button class="delete" (click)="delete(b.id)">Delete</button>
+    </div>
+  </div>
+</div>
+ 
+ 

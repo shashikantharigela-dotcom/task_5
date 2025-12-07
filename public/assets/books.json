@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1,
+    "title": "The Angular Way",
+    "author": "A. Developer",
+    "published": "2022-05-10",
+    "description": "A friendly guide to Angular.",
+    "coverUrl": " "
+  },
+  {
+    "id": 2,
+    "title": "Learning TypeScript",
+    "author": "Jane Smith",
+    "published": "2021-08-21",
+    "description": "Master TypeScript step-by-step.",
+    "coverUrl": " "
+  },
+  {
+    "id": 3,
+    "title": "JavaScript Deep Dive",
+    "author": "Kyle Brown",
+    "published": "2020-02-14",
+    "description": "A deep dive into JS internals.",
+    "coverUrl": " "
+  },
+  {
+    "id": 4,
+    "title": "RxJS in Action",
+    "author": "Sam Wilson",
+    "published": "2023-01-11",
+    "description": "Reactive programming simplified.",
+    "coverUrl": " "
+  },
+  {
+    "id": 5,
+    "title": "Node.js Essentials",
+    "author": "John Doe",
+    "published": "2020-12-05",
+    "description": "Learn backend development.",
+    "coverUrl": " "
+  },
+  {
+    "id": 6,
+    "title": "Full Stack Developer Guide",
+    "author": "Amy Clark",
+    "published": "2021-10-19",
+    "description": "Frontend + Backend in one place.",
+    "coverUrl": " "
+  },
+  {
+    "id": 7,
+    "title": "Clean Code Practices",
+    "author": "Robert C. Martin",
+    "published": "2019-03-07",
+    "description": "Write clean, maintainable code.",
+    "coverUrl": " "
+  },
+  {
+    "id": 8,
+    "title": "Design Patterns Explained",
+    "author": "Ela Green",
+    "published": "2018-07-25",
+    "description": "Common coding patterns made easy.",
+    "coverUrl": " "
+  },
+  {
+    "id": 9,
+    "title": "UI/UX for Developers",
+    "author": "Chris Miller",
+    "published": "2022-04-30",
+    "description": "Design principles for developers.",
+    "coverUrl": " "
+  },
+  {
+    "id": 10,
+    "title": "API Development Guide",
+    "author": "Alan Turing",
+    "published": "2023-09-15",
+    "description": "Building scalable APIs.",
+    "coverUrl": " "
+  }
+]
